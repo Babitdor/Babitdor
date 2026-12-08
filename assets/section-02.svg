@@ -5,9 +5,10 @@
     <style>
       text { font-family: 'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
       .mono { font-family: ui-monospace, 'JetBrains Mono', 'Cascadia Mono', 'SF Mono', Menlo, Consolas, monospace; }
+      .ss { opacity: 0; }
       @media (prefers-reduced-motion: no-preference) {
         .tw { animation: tw 4s ease-in-out infinite; }
-        .ss { animation: ss 9s linear infinite; opacity: 0; }
+        .ss { animation: ss 9s linear infinite; }
         .neb { animation: neb 14s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
         .spin { animation: spin 160s linear infinite; }
         .spin-r { animation: spin 90s linear infinite reverse; }

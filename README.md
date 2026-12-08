@@ -64,12 +64,7 @@ The full 39-entry stack map lives on the [portfolio](https://babitdorkhonglah.ne
 
 <img src="assets/section-04.svg" width="100%" alt="04 · TELEMETRY">
 
-<table>
-  <tr>
-    <td><img src="https://github-readme-stats.vercel.app/api?username=Babitdor&show_icons=true&hide_border=true&title_color=F0ABFC&icon_color=67E8F9&text_color=C7D2FE&bg_color=0B0824&card_width=420" alt="Babitdor's GitHub stats" height="195"></td>
-    <td><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Babitdor&layout=compact&langs_count=6&hide_border=true&title_color=F0ABFC&text_color=C7D2FE&bg_color=0B0824" alt="Most used languages" height="195"></td>
-  </tr>
-</table>
+<img src="assets/telemetry.svg" width="100%" alt="GitHub stats: stars, commits over the last 12 months, pull requests, public repositories, followers, and top languages by bytes.">
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=Babitdor&hide_border=true&background=0B0824&stroke=312E81&ring=A78BFA&fire=F0ABFC&sideLabels=C7D2FE&dates=8B93C9&sideNums=E0E7FF&currStreakNum=E0E7FF&currStreakLabel=67E8F9" alt="Contribution streak">

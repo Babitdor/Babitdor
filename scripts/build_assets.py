@@ -22,9 +22,10 @@ STAR_COLORS = ["#FFFFFF", "#FFFFFF", "#FFFFFF", "#DBEAFE", "#C7D2FE", "#FEF3C7",
 BASE_CSS = f"""
       text {{ font-family: {SANS}; }}
       .mono {{ font-family: {MONO}; }}
+      .ss {{ opacity: 0; }}
       @media (prefers-reduced-motion: no-preference) {{
         .tw {{ animation: tw 4s ease-in-out infinite; }}
-        .ss {{ animation: ss 9s linear infinite; opacity: 0; }}
+        .ss {{ animation: ss 9s linear infinite; }}
         .neb {{ animation: neb 14s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }}
         .spin {{ animation: spin 160s linear infinite; }}
         .spin-r {{ animation: spin 90s linear infinite reverse; }}
